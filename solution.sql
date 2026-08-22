@@ -1,18 +1,18 @@
 DROP DATABASE IF EXISTS CollegeDB;
-
 CREATE DATABASE CollegeDB;
-
 USE CollegeDB;
-
 CREATE TABLE Student (
-    StudentID numeric(10),
-    StudentName VARCHAR(20),
-    DOB DATE,
-    Gender VARCHAR(10),
-    DepartmentID numeric(10)
+    StudentID INT(5) PRIMARY KEY,
+    StudentName VARCHAR (20),
+    DOB Date ,
+    Gender VARCHAR (10) ,
+    DepartmentID INT (5) 
 );
-alter table Student
-ADD (
-     Email varchar(20),
-     phonenumber numeric(10));
-desc Student;
+
+ALTER TABLE Student
+  ADD (
+    Email VARCHAR (30),
+    PHONENumber INT(10)
+    );
+
+DESC Student;
